@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f5fa;
+  color: #333;
+  padding: 0;
+  margin: 0;
+}
+
+/* Top navbar style for heading */
+.navbar {
+  width: 100%;
+  background: #000; /* black bar */
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar h1 {
+  font-family: 'Comic Neue', cursive;
+  color: #fff;
+  font-size: 36px; /* bigger font */
+  margin: 0;
+}
+
+/* Container for input + output */
+.container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 50px;
+  padding: 40px 20px;
+}
+
+/* Input section on the left */
+.input-section {
+  flex: 1;
+  max-width: 400px;
+}
+
+/* Output section centered */
+.output-section {
+  flex: 1;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+  font-size: 14px;
+  background: #fff;
+  margin-bottom: 15px;
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  background: #6a0dad; /* purple */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #4b0082; /* darker purple */
+}
+
+/* Results box */
+#results {
+  width: 100%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Each category */
+.category {
+  margin-bottom: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.category h2 {
+  font-size: 16px;
+  color: #6a0dad; /* purple titles */
+  margin-bottom: 5px;
+  border-bottom: 1px solid #ddd;
+}
+
+.category ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.category li {
+  background: #f2e6ff;
+  margin: 3px 0;
+  padding: 6px;
+  border-radius: 4px;
+  font-size: 14px;
+}
